@@ -70,7 +70,7 @@ Compare the results obtained from Global, Adaptive, and Otsu's thresholding meth
 import cv2
 import matplotlib.pyplot as plt
 
-img = cv2.imread("mIDHUN.jpg")
+img = cv2.imread("sumith.jpg")
 
 if img is None:
     print("Error: Image not found. Check the file path.")
@@ -90,7 +90,7 @@ else:
 ```
 import cv2
 import matplotlib.pyplot as plt
-img = cv2.imread("midhun.jpg", cv2.IMREAD_GRAYSCALE)
+img = cv2.imread("sumith.jpg", cv2.IMREAD_GRAYSCALE)
 plt.imshow(img, cmap="gray")
 plt.title("Original Grayscale Image")
 plt.axis("off")
@@ -106,7 +106,7 @@ plt.show()
 ```
 import cv2
 import matplotlib.pyplot as plt
-img = cv2.imread("midhun.jpg", cv2.IMREAD_GRAYSCALE)
+img = cv2.imread("sumith.jpg", cv2.IMREAD_GRAYSCALE)
 _, result = cv2.threshold(img, 127, 255, cv2.THRESH_BINARY)
 plt.imshow(result, cmap="gray")
 plt.title("Global Thresholding")
@@ -122,7 +122,7 @@ plt.show()
 ```
 import cv2
 import matplotlib.pyplot as plt
-img = cv2.imread("midhun.jpg", cv2.IMREAD_GRAYSCALE)
+img = cv2.imread("sumith.jpg", cv2.IMREAD_GRAYSCALE)
 result = cv2.adaptiveThreshold(
     img, 255,
     cv2.ADAPTIVE_THRESH_GAUSSIAN_C,
@@ -144,7 +144,7 @@ plt.show()
 ```
 import cv2
 import matplotlib.pyplot as plt
-img = cv2.imread("midhun.jpg", cv2.IMREAD_GRAYSCALE)
+img = cv2.imread("sumith.jpg", cv2.IMREAD_GRAYSCALE)
 _, result = cv2.threshold(
     img, 0, 255,
     cv2.THRESH_BINARY + cv2.THRESH_OTSU
